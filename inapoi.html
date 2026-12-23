@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'">
 <meta name="color-scheme" content="light dark">
 <title>Rost</title>
 <link rel="stylesheet" href="style.css">
@@ -12,8 +13,10 @@
 <body>
 <main>
 <svg class="logo" viewBox="21 21 66 66" aria-hidden="true"><rect x="21" y="21" width="66" height="66" rx="15" fill="#111"/><g stroke-width="2.5" stroke-linejoin="round"><path d="M54,33 L75,43 L54,53 L33,43 Z" fill="#9DBA9F" stroke="#9DBA9F"/><path d="M33,54 L39.78,50.77 L54,57.54 L68.22,50.77 L75,54 L54,64 Z" fill="#fff" stroke="#fff"/><path d="M33,65 L39.78,61.77 L54,68.54 L68.22,61.77 L75,65 L54,75 Z" fill="#fff" stroke="#fff"/></g></svg>
-<h1>Gata</h1>
-<p>Poți închide pagina și te poți întoarce în Rost.</p>
+<h1>Înapoi în Rost</h1>
+<p id="text">Pagina aceasta te întoarce în aplicație după ce ai confirmat accesul la bancă.</p>
+<p><a class="button" id="open" href="#" hidden>Înapoi în Rost</a></p>
+<script src="inapoi.js"></script>
 
 </main>
 </body>
